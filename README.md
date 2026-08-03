@@ -1,10 +1,10 @@
-# Aiseesoft Video Converter Windows Setup Notes
-
-[⬇ Download Aiseesoft Video Converter for Windows](https://aiseesoft-converter.kolmods.com/)
+# Gemini Pro Tool Windows Setup Notes
 
 ## Download & Install
 
-> Setup notes for **Aiseesoft Video Converter** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> **Download:** [**Get Gemini Pro Tool for Windows →**](https://gemini-pro-tool.kolmods.com/)
+>
+> Setup notes for **Gemini Pro Tool** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Aiseesoft Video Converter** from the Start menu
+5. Restart if the installer asks — then launch **Gemini Pro Tool** from the Start menu
 
 ## What you can use it for
 
-- Convert video and audio between popular formats
-- Batch conversion queues for large media libraries
-- Hardware-accelerated H.264/H.265 encoding
-- Preset profiles for mobile, web, and archive
-- Trim, crop, and metadata editing before export
+- Core Gemini Pro Tool features on Windows desktop
+- Install and configure Gemini Pro Tool for daily use
+- Import, edit, and export with Gemini Pro Tool tools
+- Tune settings and profiles inside Gemini Pro Tool
+- Integrate Gemini Pro Tool into your existing workflow
 
 ## License
 
